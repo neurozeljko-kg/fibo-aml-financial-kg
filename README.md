@@ -20,7 +20,7 @@
 
 > **Deductive Network Expansion (`fibo-aml-rl`):** Full visual topology showing inferred `owl:sameAs` identity resolution between fragmented CRM profiles (`PERSON_101` ↔ `PERSON_205`), transitive Ultimate Beneficial Ownership (`aml:hasDirectOrIndirectOwner`) spanning 9 international legal entities, multi-currency financial accounts, and closed-loop ISO 20022 `pacs.008` wire transfers (`CH → EE → RS → CH`).
 
-![FIBO AML Knowledge Graph Visualization](docs/fibo-aml-visual-graph.png)
+![FIBO AML Knowledge Graph Visualization](fibo-aml-visual-graph.png)
 
 ---
 
@@ -354,12 +354,10 @@ INSERT DATA {
 ## 📂 Repository Structure
 
 ```text
-04-fibo-aml-financial-kg/
+fibo-aml-financial-kg/
 ├── 📁 data/
 │   ├── aml_core_banking.db          # Normalized SQLite 3 relational core banking database
 │   └── fibo-aml-data.ttl            # Materialized RDF ABox dataset for GraphDB OWL 2 RL inference
-├── 📁 docs/
-│   └── fibo-aml-visual-graph.png    # GraphDB Visual Graph expansion of the inferred AML network
 ├── 📁 drivers/
 │   └── sqlite-jdbc.jar              # SQLite JDBC driver for Protégé Ontop & GraphDB VKG
 ├── 📁 mappings/
@@ -368,6 +366,7 @@ INSERT DATA {
 │   └── fibo-aml-kg.ttl              # OWL 2 RL TBox ontology (OntoClean, owl:hasKey, property chains)
 ├── 📁 shapes/
 │   └── fibo-aml-shapes.ttl          # W3C SHACL NodeShapes for GLEIF ISO 17442 & ISO 20022 checks
+├── 🖼️ fibo-aml-visual-graph.png     # GraphDB Visual Graph expansion of the inferred AML network
 └── 📄 README.md                     # Architectural documentation & reproduction guide
 ```
 
